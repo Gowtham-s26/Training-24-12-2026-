@@ -1,0 +1,2 @@
+model,threshold,test_roc_auc,test_f1,test_recall,test_precision,tn,fp,fn,tp
+Logistic Regression (Tuned),0.4561,0.815,0.4789,0.7234,0.3579,186,61,13,34
