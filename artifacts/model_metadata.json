@@ -1,0 +1,8 @@
+{
+  "model": "Logistic Regression (Tuned)",
+  "threshold": 0.4560621577409202,
+  "lr_params": {
+    "C": 1.0,
+    "solver": "lbfgs"
+  }
+}

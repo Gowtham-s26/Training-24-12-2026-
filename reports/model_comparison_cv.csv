@@ -1,0 +1,4 @@
+Model,OOF ROC-AUC,OOF F1 (@0.5)
+Logistic Regression (Tuned),0.8368,0.5063
+Random Forest (Tuned),0.7972,0.4972
+XGBoost,0.7963,0.497
